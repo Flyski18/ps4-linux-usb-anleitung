@@ -2,6 +2,7 @@
 
 Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Linux-System von einem **USB-Stick** installierst und startest. Das komplette System liegt auf dem Stick. Die interne PS4-Festplatte bleibt unberührt.
 
+- **[DATEIEN.md](DATEIEN.md)** — alle Dateien mit direktem Download-Link und Prüfsumme
 - **[JAILBREAK.md](JAILBREAK.md)** — so jailbreakst du deine PS4 (Firmware, Browser-Methode, GoldHEN)
 - **[SPIELE.md](SPIELE.md)** — welche PC-Spiele laufen, welche nicht, und was mit deinen PS4-Spielen passiert
 - **[EMULATOREN.md](EMULATOREN.md)** — RetroArch und andere Emulatoren: welche Konsolen laufen
@@ -68,16 +69,39 @@ Du brauchst drei Dinge:
 
 1. **Kernel** — `bzImage` (für dein Modell)
 2. **Initramfs** — `initramfs.cpio.gz`
-3. **Distribution** — ein `tar.xz`-Archiv, zum Beispiel Arch, Artix, Debian, Ubuntu oder Kali
+3. **Distribution** — `psxitarch.tar.xz`
 
-Gute Quellen:
+Alle drei Dateien stehen mit **direktem Download-Link** in **[DATEIEN.md](DATEIEN.md)**. Du musst kein anderes Repository öffnen und dich nirgends anmelden.
 
-- Kernel und Loader: [ps4-linux/ps4-linux-loader](https://github.com/ps4-linux/ps4-linux-loader/releases)
-- Aktueller Kernel 7.0: [rmuxnet/ps4-linux-12xx](https://github.com/rmuxnet/ps4-linux-12xx)
-- Fertige Arch-Images: [LupusEtFlos/ArtixLinux-on-PS4](https://github.com/LupusEtFlos/ArtixLinux-on-PS4)
-- Linux-Payloads im Browser: [webkitty.arabpixel.net](http://webkitty.arabpixel.net/)
+### Alles in einem Schritt
 
-Benenne die Dateien genau so: `bzImage`, `initramfs.cpio.gz`, `psxitarch.tar.xz`.
+Lade das Skript für dein System herunter und starte es mit deinem Modell:
+
+**Linux oder macOS:**
+
+```bash
+bash dateien-holen.sh aeolia      # oder belize oder baikal
+```
+
+**Windows (PowerShell):**
+
+```powershell
+.\dateien-holen.ps1 -Modell aeolia
+```
+
+Das Skript lädt die drei Dateien, prüft die Prüfsumme und benennt sie richtig. Danach liegt im Ordner `ps4-linux-dateien`:
+
+```
+bzImage
+initramfs.cpio.gz
+psxitarch.tar.xz
+```
+
+### Von Hand
+
+Öffne [DATEIEN.md](DATEIEN.md), klicke die Links an und prüfe danach die Prüfsumme. Benenne den Kernel in `bzImage` um (`bzImageAeolia` → `bzImage`).
+
+> **Warum liegen die Dateien nicht im Repository?** GitHub erlaubt in einem Repository keine Dateien über 100 MB. Die Distribution ist 1,84 GB groß. Darum stehen die Dateien hinter direkten Links in [DATEIEN.md](DATEIEN.md).
 
 ---
 
@@ -191,7 +215,8 @@ mkdir /newroot/sys /newroot/tmp /newroot/var/cache /newroot/var/log /newroot/var
 
 - [PS4 Linux Tutorial von DionKill](https://dionkill.github.io/ps4-linux-tutorial/)
 - [ps4-linux/ps4-linux-loader](https://github.com/ps4-linux/ps4-linux-loader)
-- [rmuxnet/ps4-linux-12xx](https://github.com/rmuxnet/ps4-linux-12xx)
+- [ps4boot/ps4-linux — Kernel 5.3.18](https://github.com/ps4boot/ps4-linux/releases)
+- [hippie68/psxitarch-how-to](https://github.com/hippie68/psxitarch-how-to)
 - [ps4linux.com](https://ps4linux.com/)
 - [blue0x1/PS4-Multiboot](https://github.com/blue0x1/PS4-Multiboot)
 - [ConsoleMods Wiki — PS4 Jailbreak](https://consolemods.org/wiki/PS4:Standard_Jailbreak)
