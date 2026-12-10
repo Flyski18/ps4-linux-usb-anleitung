@@ -3,6 +3,7 @@
 Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Linux-System von einem **USB-Stick** installierst und startest. Das komplette System liegt auf dem Stick. Die interne PS4-Festplatte bleibt unberührt.
 
 - **[JAILBREAK.md](JAILBREAK.md)** — so jailbreakst du deine PS4 (Firmware, Browser-Methode, GoldHEN)
+- **[SPIELE.md](SPIELE.md)** — welche Spiele laufen, welche nicht, und was mit deinen PS4-Spielen passiert
 - **README.md** (diese Seite) — Linux vom USB-Stick installieren und starten
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
@@ -155,6 +156,7 @@ mkdir /newroot/sys /newroot/tmp /newroot/var/cache /newroot/var/log /newroot/var
 - Für 3D-Grafik: installiere die passenden Mesa-Treiber.
 - Übertrage Dateien per FTP (GoldHEN, Port 2121) oder per USB.
 - Übertakte die GPU nicht. Die Kühlung der PS4 ist dafür nicht gebaut.
+- Spiele: siehe [SPIELE.md](SPIELE.md).
 
 ---
 
