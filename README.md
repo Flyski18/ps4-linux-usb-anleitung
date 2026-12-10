@@ -5,13 +5,39 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 - **[JAILBREAK.md](JAILBREAK.md)** — so jailbreakst du deine PS4 (Firmware, Browser-Methode, GoldHEN)
 - **[SPIELE.md](SPIELE.md)** — welche PC-Spiele laufen, welche nicht, und was mit deinen PS4-Spielen passiert
 - **[EMULATOREN.md](EMULATOREN.md)** — RetroArch und andere Emulatoren: welche Konsolen laufen
-- **README.md** (diese Seite) — Linux vom USB-Stick installieren und starten
+- **README.md** (diese Seite) — Jailbreak in Kurzform, dann Linux vom USB-Stick
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
 
 ---
 
-## 1. Voraussetzungen
+## 0. Jailbreak in 11 Schritten
+
+Du brauchst keine Linux-Kenntnisse dafür. Die Menünamen können je nach Firmware und Sprache leicht anders heißen.
+
+| Schritt | Was du machst | Was du siehst |
+| --- | --- | --- |
+| 1 | **Einstellungen → System → Systeminformationen** | Eine Zeile wie `Systemsoftware 11.00`. Das ist deine Firmware. |
+| 2 | **Einstellungen → System → Automatische Downloads** | Schalter für Systemsoftware und Spiele. **Alle ausschalten.** |
+| 3 | **Einstellungen → Netzwerk → Internetverbindung einrichten** | Auswahl `Einfach` oder `Benutzerdefiniert`. Wähle **Benutzerdefiniert**. |
+| 4 | WLAN oder LAN, dann `IP-Adresse: Automatisch` und `DHCP-Hostname: Nicht angeben` | Die nächste Seite fragt nach dem DNS. |
+| 5 | `DNS: Manuell` → `Primärer DNS: 62.210.38.117` → sekundär leer | MTU und Proxy auf `Automatisch` lassen. |
+| 6 | `Internetverbindung testen` | `Verbunden` erscheint. Bei gesperrter DNS schlägt der Test fehl. |
+| 7 | **Einstellungen → Benutzerhandbuch** | Statt der Anleitung öffnet sich eine Webseite mit einer Liste von Firmware-Versionen. |
+| 8 | Wähle **deine Firmware** | Eine Seite mit Knöpfen wie `GoldHEN`, `Linux` oder `Payloads`. |
+| 9 | Drücke **GoldHEN** | Der Bildschirm wird kurz schwarz oder bleibt hängen. Das ist normal. |
+| 10 | Warte 10 bis 60 Sekunden | Meldung `GoldHEN loaded`. Manchmal passiert nichts sichtbar. |
+| 11 | **Einstellungen** öffnen | Ganz unten steht **Debug-Einstellungen**. Das ist der Beweis. |
+
+**Klappt die DNS nicht?** Dann blockiert dein Anbieter sie. Öffne den Browser und gehe direkt zu [webkitty.arabpixel.net](http://webkitty.arabpixel.net/) oder [karo218.ir](https://karo218.ir/). Wähle dort deine Firmware.
+
+**Welche Firmware geht?** 4.50 bis 14.02. Darüber gibt es keine öffentliche Methode. Details: [JAILBREAK.md](JAILBREAK.md).
+
+**Der Jailbreak bleibt nicht.** Im Ruhemodus bleibt er aktiv. Nach dem Ausschalten musst du ihn neu starten. Das dauert eine Minute.
+
+---
+
+## 1. Voraussetzungen für Linux
 
 | Punkt | Details |
 | --- | --- |
