@@ -2,7 +2,10 @@
 
 Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Linux-System von einem **USB-Stick** installierst und startest. Das komplette System liegt auf dem Stick. Die interne PS4-Festplatte bleibt unberührt.
 
-> **Hinweis:** Du brauchst eine bereits gejailbreakte PS4 mit passender Firmware. Dieses Repository erklärt keinen Jailbreak. Es ist nur eine Dokumentation für Bastler und Forscher.
+- **[JAILBREAK.md](JAILBREAK.md)** — so jailbreakst du deine PS4 (Firmware, Browser-Methode, GoldHEN)
+- **README.md** (diese Seite) — Linux vom USB-Stick installieren und starten
+
+> **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
 
 ---
 
@@ -11,7 +14,7 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 | Punkt | Details |
 | --- | --- |
 | Konsole | PS4 oder PS4 Pro, gejailbreakt (z. B. mit GoldHEN) |
-| Firmware | 5.05 bis 13.52 (getestet), 14.02 mit eigenem Payload |
+| Firmware | 5.05 bis 13.52, 14.02 mit eigenem Payload |
 | USB-Stick | mindestens 32 GB, besser 64 GB oder mehr, USB 3.0 |
 | Zweiter Stick | optional, für den Installations-Modus mit Skript |
 | PC | Windows, Linux oder macOS zum Vorbereiten des Sticks |
@@ -162,6 +165,7 @@ mkdir /newroot/sys /newroot/tmp /newroot/var/cache /newroot/var/log /newroot/var
 - [rmuxnet/ps4-linux-12xx](https://github.com/rmuxnet/ps4-linux-12xx)
 - [ps4linux.com](https://ps4linux.com/)
 - [blue0x1/PS4-Multiboot](https://github.com/blue0x1/PS4-Multiboot)
+- [ConsoleMods Wiki — PS4 Jailbreak](https://consolemods.org/wiki/PS4:Standard_Jailbreak)
 
 ## Lizenz
 
