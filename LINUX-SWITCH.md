@@ -3,7 +3,9 @@
 **Das Video:** „Linux auf der Nintendo Switch" — 10 Minuten 27 Sekunden, deutsch gesprochen, 1920×1080.
 Diese Seite enthält alle Kapitel mit Zeitmarke und den kompletten Text zum Nachlesen.
 
-> **Hinweis:** Das Video selbst liegt nicht im Repository. GitHub nimmt in einem Repository keine Dateien über 100 MB, und die Videodatei wird hier getrennt verteilt. Der Inhalt steht vollständig auf dieser Seite.
+**Das Video als Datei:** [switch-linux-erklaert.mp4 im Release `videos-2026-12`](https://github.com/Flyski18/ps4-linux-usb-anleitung/releases/tag/videos-2026-12) — 28 MB, MP4, H.264.
+
+> **Hinweis:** Große Videodateien liegen bei GitHub im Release, nicht im Quelltext des Repositories. Der Inhalt steht zusätzlich vollständig auf dieser Seite. So findest du alles, auch ohne das Video zu öffnen.
 
 ---
 
