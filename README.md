@@ -8,6 +8,7 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 - **[EMULATOREN.md](EMULATOREN.md)** — RetroArch und andere Emulatoren: welche Konsolen laufen
 - **[STEAMOS.md](STEAMOS.md)** — Steam und SteamOS auf der PS4: drei Wege, Anleitung, Grenzen
 - **[SWITCH.md](SWITCH.md)** — Steam auf der Nintendo Switch: warum SteamOS nicht geht, Streamen, Linux
+- **[LINUX-SWITCH.md](LINUX-SWITCH.md)** — Linux auf der Switch zum Nachlesen: Kapitel und Text des Videos
 - **README.md** (diese Seite) — Jailbreak in Kurzform, dann Linux vom USB-Stick
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
@@ -235,6 +236,8 @@ Die vollständige Anleitung mit allen drei Wegen, den Ports, den Logins, der Aus
 ## 10. Und auf der Nintendo Switch?
 
 Auf einer Switch läuft SteamOS **nicht**. Die Switch hat einen ARM-Prozessor, SteamOS ist für x86-PCs gebaut. Steam-Spiele auf der Switch gehen trotzdem — am besten über **Streamen vom PC** mit Moonlight. Wie das geht, steht in **[SWITCH.md](SWITCH.md)**.
+
+Linux selbst läuft auf der Switch nur beim Modell **V1, unpatched**. Der Weg über Hekate, SD-Partitionen, L4T Ubuntu und das Megascript steht Schritt für Schritt in **[LINUX-SWITCH.md](LINUX-SWITCH.md)** — dort liegen auch die Kapitel und der komplette Text des Videos.
 
 ---
 
