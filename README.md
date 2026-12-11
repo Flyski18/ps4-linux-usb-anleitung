@@ -9,6 +9,7 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 - **[STEAMOS.md](STEAMOS.md)** — Steam und SteamOS auf der PS4: drei Wege, Anleitung, Grenzen
 - **[SWITCH.md](SWITCH.md)** — Steam auf der Nintendo Switch: warum SteamOS nicht geht, Streamen, Linux
 - **[LINUX-SWITCH.md](LINUX-SWITCH.md)** — Linux auf der Switch zum Nachlesen: Kapitel und Text des Videos
+- **[Videos (Release)](https://github.com/Flyski18/ps4-linux-usb-anleitung/releases/tag/videos-2026-12)** — beide Erklärvideos als MP4-Datei: Linux auf der PS4 (12:55) und Linux auf der Switch (10:27)
 - **README.md** (diese Seite) — Jailbreak in Kurzform, dann Linux vom USB-Stick
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
@@ -184,7 +185,6 @@ Fehler `mount: mounting /dev on /newroot/dev failed`: Die Ordner fehlen im Archi
 
 ```bash
 mkdir /newroot/dev /newroot/media /newroot/mnt /newroot/proc /newroot/run
-mkdir /newroot/sys /newroot/tmp /newroot/var/cache /newroot/var/log /newroot/var/tmp
 ```
 
 > Führe `resume-boot` höchstens zweimal aus. Danach startet das System neu und stürzt ab. Nutze stattdessen `CTRL+ALT+DELETE`.
