@@ -7,6 +7,7 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 - **[SPIELE.md](SPIELE.md)** — welche PC-Spiele laufen, welche nicht, und was mit deinen PS4-Spielen passiert
 - **[EMULATOREN.md](EMULATOREN.md)** — RetroArch und andere Emulatoren: welche Konsolen laufen
 - **[STEAMOS.md](STEAMOS.md)** — Steam und SteamOS auf der PS4: drei Wege, Anleitung, Grenzen
+- **[SWITCH.md](SWITCH.md)** — Steam auf der Nintendo Switch: warum SteamOS nicht geht, Streamen, Linux
 - **README.md** (diese Seite) — Jailbreak in Kurzform, dann Linux vom USB-Stick
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
@@ -228,6 +229,12 @@ steam -bigpicture
 Die vollständige Anleitung mit allen drei Wegen, den Ports, den Logins, der Auslagerungsdatei und den bekannten Fehlern steht in **[STEAMOS.md](STEAMOS.md)**.
 
 > Die offizielle SteamOS-Datei von Valve läuft **nicht** auf der PS4. Valve liefert keine Treiber für den Grafikchip der Konsole.
+
+---
+
+## 10. Und auf der Nintendo Switch?
+
+Auf einer Switch läuft SteamOS **nicht**. Die Switch hat einen ARM-Prozessor, SteamOS ist für x86-PCs gebaut. Steam-Spiele auf der Switch gehen trotzdem — am besten über **Streamen vom PC** mit Moonlight. Wie das geht, steht in **[SWITCH.md](SWITCH.md)**.
 
 ---
 
