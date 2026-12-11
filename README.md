@@ -6,6 +6,7 @@ Diese Anleitung zeigt, wie du auf einer **gejailbreakten PlayStation 4** ein Lin
 - **[JAILBREAK.md](JAILBREAK.md)** — so jailbreakst du deine PS4 (Firmware, Browser-Methode, GoldHEN)
 - **[SPIELE.md](SPIELE.md)** — welche PC-Spiele laufen, welche nicht, und was mit deinen PS4-Spielen passiert
 - **[EMULATOREN.md](EMULATOREN.md)** — RetroArch und andere Emulatoren: welche Konsolen laufen
+- **[STEAMOS.md](STEAMOS.md)** — Steam und SteamOS auf der PS4: drei Wege, Anleitung, Grenzen
 - **README.md** (diese Seite) — Jailbreak in Kurzform, dann Linux vom USB-Stick
 
 > **Hinweis:** Dieses Repository erklärt keinen Jailbreak im Detail. Es ist eine Dokumentation für Bastler und Forscher. Nutzung auf eigene Gefahr.
@@ -208,6 +209,25 @@ mkdir /newroot/sys /newroot/tmp /newroot/var/cache /newroot/var/log /newroot/var
 - Übertrage Dateien per FTP (GoldHEN, Port 2121) oder per USB.
 - Übertakte die GPU nicht. Die Kühlung der PS4 ist dafür nicht gebaut.
 - Spiele: siehe [SPIELE.md](SPIELE.md) und [EMULATOREN.md](EMULATOREN.md).
+
+---
+
+## 9. Steam oder SteamOS statt psxitarch?
+
+Du willst lieber Steam mit Konsolen-Oberfläche statt eines Desktop-Linux? Das geht auch.
+
+- **Einfachster Weg:** Steam auf dein psxitarch installieren. Zwei Befehle, 10 Minuten:
+
+```bash
+sudo pacman -S steam
+steam -bigpicture
+```
+
+- **Echtes SteamOS:** Es gibt Ports von SteamOS 3 für die PS4. Der älteste ist von 2022, der neueste von September 2026. Beide brauchen denselben Jailbreak und dieselbe USB-Methode wie diese Anleitung.
+
+Die vollständige Anleitung mit allen drei Wegen, den Ports, den Logins, der Auslagerungsdatei und den bekannten Fehlern steht in **[STEAMOS.md](STEAMOS.md)**.
+
+> Die offizielle SteamOS-Datei von Valve läuft **nicht** auf der PS4. Valve liefert keine Treiber für den Grafikchip der Konsole.
 
 ---
 
